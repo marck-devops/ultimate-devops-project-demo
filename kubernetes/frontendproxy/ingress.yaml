@@ -8,7 +8,7 @@ metadata:
 spec:
   ingressClassName: alb
   rules:
-    - host: www.altidor.tech
+    - host: shop.altidor.tech
       http:
         paths:
           - path: "/"
